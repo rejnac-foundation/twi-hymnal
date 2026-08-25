@@ -5,7 +5,7 @@ The repository contains all the 770 Memeneda Akwanhwefo Nnwom hymnal lyrics in T
 
 **Disclosure:** The lyrics were prepared on VideoPsalm Church Presentation software (open-source), exported in its native (.vpc) format, and extracted as (.Json) file.
 
-Memeneda Akwanhwefo Nnwom is part of several other SDA music lyrics under refinement in different languages. 
+Memeneda Akwanhwefo Nnwom database is part of several other SDA music lyrics under refinement in different languages. 
 
 # Mission
 Enhancing Adventist worship in local languages.
